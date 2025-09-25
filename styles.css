@@ -1,0 +1,53 @@
+.mwg_effect000 {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    display: grid;
+    place-items: center;
+    background: #f2e2f3;
+}
+
+.mwg_effect000 .medias {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+.mwg_effect000 .medias img {
+    width: 11vw;
+    height: 11vw;
+    object-fit: contain;
+    border-radius: 4%;
+    display: block;
+    pointer-events: none;
+    will-change: transform;
+    box-shadow: 8px 8px 20px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.mwg_effect000 .medias .card1 {
+    
+    transform: rotate(5deg) translateY(20px);
+}
+
+.mwg_effect000 .medias div:nth-child(3), .mwg_effect000 .medias div:nth-child(4) {
+    margin-left: -100px;
+}
+
+.mwg_effect000 .medias .card2 {
+    transform: rotate(-5deg) translateX(-50px) translateY(-10px);
+}
+
+@media (max-width: 768px) {
+    .mwg_effect000 .header {
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .mwg_effect000 .medias {
+        gap: 2vw;
+    }
+    .mwg_effect000 .medias img {
+        width: 18vw;
+        height: 18vw;
+    }
+}
